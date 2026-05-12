@@ -1,0 +1,2 @@
+# PokedexAPI
+SAGISI_POKEDEX
